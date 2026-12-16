@@ -1,10 +1,10 @@
 [
     {
-        id: 'famous_history',
-        name: 'Leghíresebb történelmi személyek',
-        icon: '🏛️',
-        color: 'from-amber-500 to-orange-700',
-        words: [
+        "id": "famous_history",
+        "name": "Leghíresebb történelmi személyek",
+        "icon": "🏛️",
+        "color": "from-amber-500 to-orange-700",
+        "words": [
             "Hammurapi", "Platón", "Arisztotelész", "Nagy Sándor", "Julius Caesar",
             "Augustus", "Mózes", "Jézus", "Attila", "Mohamed",
             "Nagy Károly", "Leonardo da Vinci", "Gutenberg", "Dózsa György", "Álmos",
@@ -27,11 +27,11 @@
         ]
     },
     {
-        id: 'all_history',
-        name: 'Összes történelmi személy',
-        icon: '📜',
-        color: 'from-stone-500 to-slate-700',
-        words: [
+        "id": "all_history",
+        "name": "Összes történelmi személy",
+        "icon": "📜",
+        "color": "from-stone-500 to-slate-700",
+        "words": [
             "Hammurapi", "Kleiszthenész", "Periklész", "Platón", "Arisztotelész",
             "Hérodotosz", "Nagy Sándor", "Julius Caesar", "Augustus", "Kheopsz",
             "Ábrahám", "Mózes", "Jézus", "Szent Péter", "Szent Pál",
@@ -71,22 +71,22 @@
         ]
     },
     {
-        id: 'ottoman_era',
-        name: 'A török hódoltság kora Magyarország személyei',
-        icon: '⚔️',
-        color: 'from-red-600 to-rose-900',
-        words: [
+        "id": "ottoman_era",
+        "name": "A török hódoltság kora Magyarország személyei",
+        "icon": "⚔️",
+        "color": "from-red-600 to-rose-900",
+        "words": [
             "I. Szulejmán", "II. Lajos", "Szapolyai János", "I. Ferdinánd", "Dobó István",
             "Zrínyi Miklós (a szigetvári hős)", "Báthory István", "Bocskai István", "Bethlen Gábor",
             "Zrínyi Miklós (a költő és hadvezér)", "I. Lipót", "Savoyai Jenő"
         ]
     },
     {
-        id: 'class_10c',
-        name: '10.C osztály',
-        icon: '🎓',
-        color: 'from-cyan-500 to-blue-700',
-        words: [
+        "id": "class_10c",
+        "name": "10.C osztály",
+        "icon": "🎓",
+        "color": "from-cyan-500 to-blue-700",
+        "words": [
             "Bábel Áron",
             "Csaby Lilien",
             "Csóka Zsófi Csenge",
